@@ -1,0 +1,14 @@
+{
+  "name": "Water Station Log",
+  "short_name": "Water Log",
+  "description": "Daily delivery, sales and container log for a water refilling station.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12212e",
+  "theme_color": "#12212e",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

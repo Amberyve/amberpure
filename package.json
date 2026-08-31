@@ -1,0 +1,17 @@
+{
+  "name": "water-station-log",
+  "version": "1.0.0",
+  "description": "Delivery, sales and container log for a water refilling station. Runs on your own server.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.5.0" },
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node test.mjs",
+    "backup": "node backup.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.0.0"
+  }
+}
